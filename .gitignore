@@ -1,0 +1,18 @@
+# Frontend dependencies & build
+node_modules/
+dist/
+.vite/
+
+# Backend / Python (ready for when you add backend)
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.db
+*.sqlite3
+
+# Secrets & OS files
+.env
+.env.local
+.DS_Store
+Thumbs.db
